@@ -2,7 +2,7 @@
 
 **By:** Latifah (Support Specialist applicant)
 **Date:** 29 December 2026
-**Tested with:** Firefox, ChatGPT (GPT-6-Luna), [operating system], AI Wallet [version]
+**Tested with:** Firefox, ChatGPT (GPT-6-Luna), Windows, AI Wallet 0.2.4
 
 ## What I tested
 
