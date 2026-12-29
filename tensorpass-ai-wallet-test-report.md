@@ -20,6 +20,7 @@
 - **I expected:** Android too, as the documentation lists it
 - **Why it matters:** Android users may think they cannot use it
 - **Fix:** include Android in the chat's answer
+- **Already Reported:** https://github.com/GimGyumin/Luma-Music
 
 ![The chat answer](chat-answer.png)
 
